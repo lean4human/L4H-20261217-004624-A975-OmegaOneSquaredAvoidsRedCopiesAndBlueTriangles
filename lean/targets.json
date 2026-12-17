@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-004624-A975-OmegaOneSquaredAvoidsRedCopiesAndBlueTriangles",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "520ee48ded7456eba2d323b80c90bbac0796bc6cb43599c7d1400576e0d02750",
+      "source": {
+        "revision": "5da625a674532a1fc9f56470f8bd755dbed6b80d",
+        "path": "README.md",
+        "sha256": "498096718a2a6e21d18091f7b7424cc31ea5dec768668bcafe519a102be95732",
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal"
+        ],
+        "locator": "Section 7 (Set theory), item 7.85, printed page 13, PDF page 8",
+        "prior_credit": "Paul Erdős and András Hajnal posed the question. Hajnal's 1971 paper gives the negative relation under the continuum hypothesis via a triangle-free graph with no independent subset of the full order type."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does the following negative ordinal partition relation hold in ZFC?\n$$\n\\omega_1^2 \\not\\to (\\omega_1^2, 3)^2\n$$\nEquivalently, is there a red–blue coloring of the unordered pairs of distinct points of $\\omega_1^2$ with both of the following properties?\n\n- There is no order embedding $e \\colon \\omega_1^2 \\hookrightarrow \\omega_1^2$ whose image has all its pairs red.\n- There are no three distinct points whose three pairs are all blue.",
+          "title": "Avoiding red ordinal copies and blue triangles on the square of the first uncountable ordinal",
+          "value": "The target records which order type must be avoided in red and fixes the blue obstruction to a triangle. It gives a precise statement for checking a proof or disproof in ZFC."
+        },
+        "zh": {
+          "statement": "在 ZFC 中，下列否定序数划分关系成立吗？\n$$\n\\omega_1^2 \\not\\to (\\omega_1^2, 3)^2\n$$\n等价地，能否将 $\\omega_1^2$ 中不同元素组成的无序对染成红、蓝两色，使下列两条同时成立？\n\n- 不存在保序嵌入 $e \\colon \\omega_1^2 \\hookrightarrow \\omega_1^2$，使其像中的所有无序对都是红色。\n- 不存在三个不同的点，使它们组成的三个无序对都是蓝色。",
+          "title": "首个不可数序数的平方上能否同时避开红色同序副本与蓝色三角形",
+          "value": "目标明确红色须避开的序型，并把蓝色禁形固定为三角形，供核对 ZFC 下的证明或否证。"
+        }
+      }
+    }
+  }
 }
